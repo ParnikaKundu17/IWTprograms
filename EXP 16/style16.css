@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:beige;
+    text-align: center;
+    margin: 0;
+}
+
+/* Header styling */
+header {
+    background-color:rgb(241, 140, 140);
+    color: white;
+    padding: 20px;
+}
+
+/* Pseudo-element ::before */
+h2::before {
+    content: "★ ";
+    color:cornflowerblue;
+}
+
+/* Pseudo-element ::after */
+h2::after {
+    content: " ★";
+    color:cornflowerblue;
+}
+
+/* Pseudo-class :hover */
+a:hover {
+    color: red;
+    background-color: yellow;
+}
+
+/* Pseudo-class :active */
+button:active {
+    background-color: green;
+    color: white;
+}
+
+/* Pseudo-class :first-child */
+li:first-child {
+    color: red;
+    font-weight: bold;
+}
+
+/* Pseudo-class :nth-child */
+li:nth-child(2) {
+    color: blue;
+}
+
+/* Pseudo-element ::first-letter */
+p::first-letter {
+    font-size: 25px;
+    color: red;
+}
+
+/* Footer */
+footer {
+    background-color:rgb(241, 140, 140);
+    color: white;
+    padding: 10px;
+}
