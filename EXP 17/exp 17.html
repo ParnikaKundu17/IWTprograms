@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf2f8;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background: #273c75;
+            color: white;
+            padding: 20px;
+            animation: slide 2s ease;
+        }
+
+        /* Keyframe animation */
+        @keyframes slide {
+            from {
+                transform: translateY(-100px);
+            }
+            to {
+                transform: translateY(0);
+            }
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        /* Card design */
+        .card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+            transition: transform 0.5s,
+                        box-shadow 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.08) rotate(2deg);
+            box-shadow: 0 8px 20px gray;
+        }
+
+        /* Image animation */
+        img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        /* Button transition */
+        button {
+            background: #273c75;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            background: #e84118;
+            transform: translateY(-5px);
+        }
+
+        /* Continuous animation */
+        .circle {
+            width: 50px;
+            height: 50px;
+            background: orange;
+            border-radius: 50%;
+            margin: 20px auto;
+            animation: bounce 1.5s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-25px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CSS Animation Website</h1>
+        <p>Transforms, Transitions and Keyframes</p>
+    </header>
+
+    <div class="circle"></div>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1015/300/180"
+                 alt="Nature">
+            <h2>Nature</h2>
+            <p>Beautiful nature images with hover effects.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1011/300/180"
+                 alt="Mountain">
+            <h2>Mountains</h2>
+            <p>Enjoy beautiful mountain scenery.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1018/300/180"
+                 alt="Forest">
+            <h2>Forest</h2>
+            <p>Discover the beauty of green forests.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
